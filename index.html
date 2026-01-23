@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Mwine Edwin - IT Student passionate about programming, web development, and computer networking. View my portfolio to see my skills and projects.">
+    <title>Mwine Edwin | IT Student Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">ME</span>
+                <span class="logo-text">Mwine Edwin</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="hero-greeting">Hello, I'm</span>
+                    <h1 class="hero-title">
+                        <span class="gradient-text">Mwine Edwin</span>
+                    </h1>
+                    <p class="hero-subtitle">IT Student | Aspiring Software Developer | Real Estate Enthusiast</p>
+                    <p class="hero-description">
+                        Passionate about learning technology, improving programming skills, and working on real-world
+                        projects that make a difference.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-card">
+                        <div class="card-glow"></div>
+                        <div class="code-snippet">
+                            <div class="code-header">
+                                <div class="code-dots">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                </div>
+                                <span class="code-title">portfolio.py</span>
+                            </div>
+                            <div class="code-body">
+                                <pre><code><span class="code-keyword">class</span> <span class="code-class">ITStudent</span>:
+    <span class="code-keyword">def</span> <span class="code-function">__init__</span>(<span class="code-variable">self</span>):
+        <span class="code-variable">self</span>.name = <span class="code-string">"Mwine Edwin"</span>
+        <span class="code-variable">self</span>.role = <span class="code-string">"IT Student"</span>
+        <span class="code-variable">self</span>.skills = [
+            <span class="code-string">"Python"</span>, <span class="code-string">"Java"</span>, <span class="code-string">"C"</span>,
+            <span class="code-string">"HTML"</span>, <span class="code-string">"CSS"</span>, <span class="code-string">"Git"</span>
+        ]
+        <span class="code-variable">self</span>.passion = <span class="code-string">"Building Solutions"</span>
+    
+    <span class="code-keyword">def</span> <span class="code-function">learn</span>(<span class="code-variable">self</span>):
+        <span class="code-keyword">return</span> <span class="code-string">"Never stop growing!"</span></code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get To Know Me</span>
+                <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-paragraph highlight">
+                        I am an enthusiastic IT student with a strong passion for learning and exploring new
+                        technologies. Currently pursuing my studies at Harvard University, I am dedicated to improving
+                        my programming skills and understanding the intricacies of web development and computer
+                        networking.
+                    </p>
+                    <p class="about-paragraph">
+                        My journey in technology is driven by a desire to work on real-world projects that solve
+                        practical problems and create meaningful impact. I believe in continuous learning and staying
+                        updated with the latest technological advancements.
+                    </p>
+                    <p class="about-paragraph">
+                        My goals are clear: to become a skilled software developer who builds innovative solutions,
+                        explore opportunities in real estate development, and contribute useful applications that make a
+                        difference in people's lives. I am committed to growing in the tech field and making my mark as
+                        a developer.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <h3 class="stat-number">7+</h3>
+                            <p class="stat-label">Programming Languages</p>
+                        </div>
+                        <div class="stat-card">
+                            <h3 class="stat-number">10+</h3>
+                            <p class="stat-label">Projects Completed</p>
+                        </div>
+                        <div class="stat-card">
+                            <h3 class="stat-number">100%</h3>
+                            <p class="stat-label">Dedication</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-frame">
+                        <div class="frame-glow"></div>
+                        <div class="profile-placeholder">
+                            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                                    </linearGradient>
+                                </defs>
+                                <circle cx="100" cy="80" r="40" fill="url(#grad1)" />
+                                <path d="M 60 130 Q 100 110 140 130 Q 140 160 100 170 Q 60 160 60 130"
+                                    fill="url(#grad1)" />
+                            </svg>
+                        </div>
+                        <div class="floating-badge badge-1">
+                            <span>💻</span>
+                            <p>Web Dev</p>
+                        </div>
+                        <div class="floating-badge badge-2">
+                            <span>🔧</span>
+                            <p>Problem Solver</p>
+                        </div>
+                        <div class="floating-badge badge-3">
+                            <span>🚀</span>
+                            <p>Innovator</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">My Academic Journey</span>
+                <h2 class="section-title">Education</h2>
+            </div>
+            <div class="education-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-card">
+                            <div class="timeline-year">2025 - 2026</div>
+                            <h3 class="timeline-title">Information Technology Studies</h3>
+                            <p class="timeline-school">Harvard University</p>
+                            <p class="timeline-description">
+                                Currently pursuing comprehensive IT education with focus on programming fundamentals,
+                                web development technologies, and computer networking principles. Developing practical
+                                skills through hands-on projects and real-world applications.
+                            </p>
+                            <div class="timeline-subjects">
+                                <span class="subject-tag">Programming</span>
+                                <span class="subject-tag">Web Development</span>
+                                <span class="subject-tag">Networking</span>
+                                <span class="subject-tag">Database Management</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What I Can Do</span>
+                <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+            </div>
+            <div class="skills-grid">
+                <!-- Programming Languages -->
+                <div class="skill-category">
+                    <div class="category-header">
+                        <div class="category-icon">💻</div>
+                        <h3 class="category-title">Programming Languages</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Python</span>
+                                <span class="skill-level">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Java</span>
+                                <span class="skill-level">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">C</span>
+                                <span class="skill-level">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Web Technologies -->
+                <div class="skill-category">
+                    <div class="category-header">
+                        <div class="category-icon">🌐</div>
+                        <h3 class="category-title">Web Technologies</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">HTML5</span>
+                                <span class="skill-level">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">CSS3</span>
+                                <span class="skill-level">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 88%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools & Version Control -->
+                <div class="skill-category">
+                    <div class="category-header">
+                        <div class="category-icon">🛠️</div>
+                        <h3 class="category-title">Tools & Version Control</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Git</span>
+                                <span class="skill-level">82%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 82%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">GitHub</span>
+                                <span class="skill-level">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="--progress: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="skill-category">
+                    <div class="category-header">
+                        <div class="category-icon">🎯</div>
+                        <h3 class="category-title">Professional Skills</h3>
+                    </div>
+                    <div class="soft-skills">
+                        <div class="soft-skill-tag">Problem Solving</div>
+                        <div class="soft-skill-tag">Teamwork</div>
+                        <div class="soft-skill-tag">Communication</div>
+                        <div class="soft-skill-tag">Basic Networking</div>
+                        <div class="soft-skill-tag">Critical Thinking</div>
+                        <div class="soft-skill-tag">Quick Learning</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">My Work</span>
+                <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">View Project →</a>
+                        </div>
+                        <div class="project-placeholder">
+                            <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="projectGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                                    </linearGradient>
+                                </defs>
+                                <rect width="400" height="300" fill="url(#projectGrad1)" opacity="0.1" />
+                                <rect x="50" y="80" width="300" height="140" rx="10" fill="url(#projectGrad1)"
+                                    opacity="0.8" />
+                                <circle cx="200" cy="150" r="30" fill="white" opacity="0.9" />
+                                <path d="M 185 150 L 200 135 L 215 150 L 200 165 Z" fill="url(#projectGrad1)" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">HTML</span>
+                            <span class="project-tag">CSS</span>
+                            <span class="project-tag">JavaScript</span>
+                        </div>
+                        <h3 class="project-title">Personal Portfolio Website</h3>
+                        <p class="project-description">
+                            A responsive and modern portfolio website showcasing my skills, projects, and experience.
+                            Built from scratch using HTML5, CSS3, and vanilla JavaScript to demonstrate web development
+                            fundamentals and design principles.
+                        </p>
+                        <div class="project-features">
+                            <div class="feature">✓ Responsive Design</div>
+                            <div class="feature">✓ Modern UI/UX</div>
+                            <div class="feature">✓ Interactive Elements</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">View Project →</a>
+                        </div>
+                        <div class="project-placeholder">
+                            <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="projectGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#f093fb;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#f5576c;stop-opacity:1" />
+                                    </linearGradient>
+                                </defs>
+                                <rect width="400" height="300" fill="url(#projectGrad2)" opacity="0.1" />
+                                <rect x="80" y="60" width="240" height="180" rx="8" fill="url(#projectGrad2)"
+                                    opacity="0.8" />
+                                <rect x="100" y="80" width="80" height="60" rx="4" fill="white" opacity="0.9" />
+                                <rect x="100" y="150" width="80" height="60" rx="4" fill="white" opacity="0.9" />
+                                <rect x="190" y="80" width="110" height="130" rx="4" fill="white" opacity="0.9" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Python</span>
+                            <span class="project-tag">Learning</span>
+                        </div>
+                        <h3 class="project-title">Python Learning Projects</h3>
+                        <p class="project-description">
+                            Collection of Python projects focused on learning programming concepts including data
+                            structures,
+                            algorithms, and object-oriented programming. These projects helped solidify fundamental
+                            programming
+                            skills and problem-solving abilities.
+                        </p>
+                        <div class="project-features">
+                            <div class="feature">✓ OOP Concepts</div>
+                            <div class="feature">✓ Data Structures</div>
+                            <div class="feature">✓ Problem Solving</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">View Project →</a>
+                        </div>
+                        <div class="project-placeholder">
+                            <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="projectGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#4facfe;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#00f2fe;stop-opacity:1" />
+                                    </linearGradient>
+                                </defs>
+                                <rect width="400" height="300" fill="url(#projectGrad3)" opacity="0.1" />
+                                <circle cx="200" cy="150" r="60" fill="url(#projectGrad3)" opacity="0.8" />
+                                <circle cx="200" cy="150" r="40" fill="white" opacity="0.9" />
+                                <path d="M 200 110 L 200 190 M 160 150 L 240 150" stroke="url(#projectGrad3)"
+                                    stroke-width="6" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="project-tag">Networking</span>
+                            <span class="project-tag">IT</span>
+                        </div>
+                        <h3 class="project-title">Network Configuration Labs</h3>
+                        <p class="project-description">
+                            Hands-on networking projects exploring basic network configuration, routing, and protocols.
+                            These practical exercises enhanced understanding of computer networking fundamentals and
+                            network troubleshooting techniques.
+                        </p>
+                        <div class="project-features">
+                            <div class="feature">✓ Network Setup</div>
+                            <div class="feature">✓ Troubleshooting</div>
+                            <div class="feature">✓ Protocol Learning</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Let's Connect</span>
+                <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 class="contact-subtitle">Let's work together!</h3>
+                    <p class="contact-description">
+                        I'm always open to discussing new projects, creative ideas, or opportunities to be part of your
+                        vision.
+                        Feel free to reach out through any of the channels below.
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <a href="mailto:mwineedwin20@gmail.com">mwineedwin20@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📱</div>
+                            <div class="contact-text">
+                                <h4>Phone</h4>
+                                <a href="tel:0798971325">0798971325</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-text">
+                                <h4>Location</h4>
+                                <p>Kanombe, Rwanda</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Project Collaboration" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            Send Message
+                            <span class="btn-arrow">→</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <p class="footer-text">© 2026 Mwine Edwin. All rights reserved.</p>
+                </div>
+                <div class="footer-right">
+                    <p class="footer-text">Designed & Built with passion 💜</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
